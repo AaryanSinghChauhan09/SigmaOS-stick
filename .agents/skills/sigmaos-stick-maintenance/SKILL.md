@@ -1,6 +1,6 @@
 ---
 name: sigmaos-stick-maintenance
-description: Maintain SigmaOS-stick (system): Write ISOs to USB with hash verification
+description: "Maintain SigmaOS-stick (system): Write ISOs to USB with hash verification"
 ---
 
 # SigmaOS-stick Maintenance & Parity Skill
