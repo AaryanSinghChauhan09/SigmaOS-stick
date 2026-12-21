@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 1 source file(s), ~148 non-empty LOC
 - **Tests:** `tests/` present
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-usb`
+
+Generated scaffold stub (Plan/AssetRegistry placeholder); working implementation already exists in SigmaOS-usb. Repo archived (reversible via unarchive).
+
 ## Build & Test
 
 ```sh
