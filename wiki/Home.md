@@ -4,7 +4,7 @@ Write ISOs to USB with hash verification
 
 ## Overview
 
-`SigmaOS-stick` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-stick` — Write ISOs to USB with hash verification. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
