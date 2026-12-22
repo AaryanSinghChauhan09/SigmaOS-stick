@@ -3,7 +3,7 @@ name = "sigmaos_stick"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS stick component SigmaOS-native component"
+description = "Write ISOs to USB with hash verification"
 
 [lib]
 name = "sigmaos_stick"
