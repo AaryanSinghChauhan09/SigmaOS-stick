@@ -2,6 +2,7 @@
 name = "SigmaOS-stick"
 tier = 4
 description = "Write ISOs to USB with hash verification"
+language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['usb-flasher', 'iso-writer-engine', 'sha256-media-verifier']
 upstream_inspirations = ['https://github.com/linuxmint/mintstick']
